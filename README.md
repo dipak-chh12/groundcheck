@@ -76,14 +76,17 @@ by this prototype.
 
 ## Possible frty2 connection
 
-The editable [`frty2-groundcheck.excalidraw`](frty2-groundcheck.excalidraw) sketch
-shows how this grounding step could support the three frty2 products:
+The same grounding step could sit between an AI output and a real-world action:
 
-- **WAWM:** check a proposed WhatsApp reply against a business policy or FAQ.
-- **Academy:** check a tutor answer against a lesson or staff SOP.
-- **Assure:** check an inspection pass/fail explanation against a video transcript
-  and inspection checklist.
+1. Take a policy, SOP, or inspection checklist as the reference.
+2. Check the AI-generated reply, tutor answer, or inspection explanation claim by
+   claim.
+3. Allow supported output to proceed and flag unsupported or contradicted output
+   for human review.
 
-In production, unsupported or contradictory claims could be blocked or sent for
-human review. This prototype demonstrates that core check without integrating
-with the actual frty2 products.
+That pattern could support WAWM's WhatsApp replies, Academy's tutor answers, and
+Assure's inspection decisions. The diagram below shows the flow; this prototype
+demonstrates the GroundCheck step without integrating with the actual frty2
+products.
+
+![GroundCheck and frty2 grounded AI decisions](frty2-groundcheck.svg)

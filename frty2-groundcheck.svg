@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1152" viewBox="0 0 2048 1152" role="img" aria-labelledby="title desc">
+  <title id="title">GroundCheck and frty2 grounded AI decisions</title>
+  <desc id="desc">A reference document and an AI output flow into GroundCheck. Supported outputs can be sent, while unsupported or contradicted outputs are flagged for human review. The pattern can apply to WAWM, Academy, and Assure.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1e1e1e"/>
+    </marker>
+    <filter id="roughen" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4"/>
+    </filter>
+    <style>
+      .ink { fill: #1e1e1e; stroke: #1e1e1e; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .hand { font-family: "Comic Sans MS", "Bradley Hand", cursive; fill: #1e1e1e; text-anchor: middle; }
+      .title { font-size: 46px; font-weight: 700; }
+      .label { font-size: 30px; font-weight: 700; }
+      .body { font-size: 27px; }
+      .small { font-size: 25px; }
+    </style>
+  </defs>
+
+  <rect width="2048" height="1152" fill="#ffffff"/>
+
+  <text x="1024" y="92" class="hand title">GroundCheck × frty2: grounded AI decisions</text>
+
+  <g filter="url(#roughen)">
+    <rect x="130" y="280" width="455" height="245" rx="48" fill="#dbeafe" class="ink"/>
+    <rect x="130" y="665" width="455" height="245" rx="48" fill="#fef3c7" class="ink"/>
+    <ellipse cx="1024" cy="565" rx="292" ry="178" fill="#ede9fe" class="ink"/>
+    <rect x="1470" y="300" width="445" height="205" rx="48" fill="#dcfce7" class="ink"/>
+    <rect x="1470" y="690" width="445" height="235" rx="48" fill="#fee2e2" class="ink"/>
+  </g>
+
+  <g class="ink" fill="none" marker-end="url(#arrow)">
+    <path d="M 585 402 C 700 420, 745 475, 770 500"/>
+    <path d="M 585 790 C 700 750, 745 680, 770 630"/>
+    <path d="M 1300 505 C 1380 450, 1425 420, 1470 410"/>
+    <path d="M 1300 635 C 1380 710, 1425 760, 1470 785"/>
+  </g>
+
+  <text x="357" y="350" class="hand label">REFERENCE</text>
+  <text x="357" y="405" class="hand body">
+    <tspan x="357" dy="0">Policy / SOP /</tspan>
+    <tspan x="357" dy="40">inspection checklist</tspan>
+  </text>
+
+  <text x="357" y="735" class="hand label">AI OUTPUT</text>
+  <text x="357" y="790" class="hand body">
+    <tspan x="357" dy="0">Reply / tutor answer /</tspan>
+    <tspan x="357" dy="40">pass-fail explanation</tspan>
+  </text>
+
+  <text x="1024" y="515" class="hand label">GROUNDCHECK</text>
+  <text x="1024" y="575" class="hand body">
+    <tspan x="1024" dy="0">Claim-level evidence</tspan>
+    <tspan x="1024" dy="42">+ contradiction check</tspan>
+  </text>
+
+  <text x="1692" y="380" class="hand label">SUPPORTED</text>
+  <text x="1692" y="435" class="hand body">allow / send</text>
+
+  <text x="1692" y="755" class="hand label">UNSUPPORTED /</text>
+  <text x="1692" y="800" class="hand label">CONTRADICTED</text>
+  <text x="1692" y="855" class="hand body">flag / human review</text>
+
+  <text x="350" y="1035" class="hand label">WAWM</text>
+  <text x="350" y="1075" class="hand small">WhatsApp reply</text>
+
+  <text x="1024" y="1000" class="hand label">ACADEMY</text>
+  <text x="1024" y="1040" class="hand small">Tutor answer / SOP</text>
+
+  <text x="1695" y="1035" class="hand label">ASSURE</text>
+  <text x="1695" y="1075" class="hand small">Inspection decision</text>
+</svg>
