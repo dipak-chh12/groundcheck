@@ -10,7 +10,7 @@
       <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4"/>
     </filter>
     <style>
-      .ink { fill: #1e1e1e; stroke: #1e1e1e; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+      .ink { stroke: #1e1e1e; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
       .hand { font-family: "Comic Sans MS", "Bradley Hand", cursive; fill: #1e1e1e; text-anchor: middle; }
       .title { font-size: 46px; font-weight: 700; }
       .label { font-size: 30px; font-weight: 700; }
