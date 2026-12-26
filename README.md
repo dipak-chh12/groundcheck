@@ -89,4 +89,4 @@ Assure's inspection decisions. The diagram below shows the flow; this prototype
 demonstrates the GroundCheck step without integrating with the actual frty2
 products.
 
-![GroundCheck and frty2 grounded AI decisions](frty2-groundcheck.svg)
+![GroundCheck and frty2 grounded AI decisions](frty2-groundcheck.svg?v=2)

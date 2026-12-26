@@ -23,15 +23,15 @@
 
   <text x="1024" y="92" class="hand title">GroundCheck × frty2: grounded AI decisions</text>
 
-  <g filter="url(#roughen)">
-    <rect x="130" y="280" width="455" height="245" rx="48" fill="#dbeafe" class="ink"/>
-    <rect x="130" y="665" width="455" height="245" rx="48" fill="#fef3c7" class="ink"/>
-    <ellipse cx="1024" cy="565" rx="292" ry="178" fill="#ede9fe" class="ink"/>
-    <rect x="1470" y="300" width="445" height="205" rx="48" fill="#dcfce7" class="ink"/>
-    <rect x="1470" y="690" width="445" height="235" rx="48" fill="#fee2e2" class="ink"/>
+  <g>
+    <rect x="130" y="280" width="455" height="245" rx="48" style="fill:#dbeafe;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+    <rect x="130" y="665" width="455" height="245" rx="48" style="fill:#fef3c7;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+    <ellipse cx="1024" cy="565" rx="292" ry="178" style="fill:#ede9fe;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+    <rect x="1470" y="300" width="445" height="205" rx="48" style="fill:#dcfce7;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
+    <rect x="1470" y="690" width="445" height="235" rx="48" style="fill:#fee2e2;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round"/>
   </g>
 
-  <g class="ink" fill="none" marker-end="url(#arrow)">
+  <g style="fill:none;stroke:#1e1e1e;stroke-width:5;stroke-linecap:round;stroke-linejoin:round" marker-end="url(#arrow)">
     <path d="M 585 402 C 700 420, 745 475, 770 500"/>
     <path d="M 585 790 C 700 750, 745 680, 770 630"/>
     <path d="M 1300 505 C 1380 450, 1425 420, 1470 410"/>
