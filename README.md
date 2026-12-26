@@ -73,3 +73,17 @@ easy to inspect, but it will not understand every paraphrase or complex
 implication. A production version could combine these rules with a natural
 language-entailment model or an LLM judge, ideally retaining the evidence shown
 by this prototype.
+
+## Possible frty2 connection
+
+The editable [`frty2-groundcheck.excalidraw`](frty2-groundcheck.excalidraw) sketch
+shows how this grounding step could support the three frty2 products:
+
+- **WAWM:** check a proposed WhatsApp reply against a business policy or FAQ.
+- **Academy:** check a tutor answer against a lesson or staff SOP.
+- **Assure:** check an inspection pass/fail explanation against a video transcript
+  and inspection checklist.
+
+In production, unsupported or contradictory claims could be blocked or sent for
+human review. This prototype demonstrates that core check without integrating
+with the actual frty2 products.
